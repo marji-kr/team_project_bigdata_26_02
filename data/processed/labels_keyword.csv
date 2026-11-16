@@ -563,3 +563,8 @@
 2611.09012,trading,rl
 2611.08701,trading,rl
 2611.07287,forecasting,other
+2611.18531,other,llm
+2611.18493,trading,llm
+2611.18150,trading,llm
+2611.17515,credit_fraud,llm
+2611.17329,portfolio,rl
