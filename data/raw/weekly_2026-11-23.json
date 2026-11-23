@@ -1,0 +1,67 @@
+[
+ {
+  "arxiv_id": "2611.27978",
+  "title": "A Methodologically Rigorous Benchmark of Linear Regression,RNN, and LSTM for S&P 500 Forecasting:Identifying Sources of Performance Inflation in Financial DeepLearning",
+  "abstract": "This study examines one-day-ahead forecasting of the S&P 500 closing level using a 2006-2025 dataset that includes fundamental price data, macroeconomic indicators, and engineered technical features. We benchmark three model families, namely linear regression, vanilla recurrent neural networks (RNN), and long short-term memory networks (LSTM), within a unified preprocessing and chronological evaluation pipeline. A central contribution of this work is a methodological audit of common practices in the deep-learning-for-stock-prediction literature. We identify three sources of result inflation that frequently appear in published methodologies: wavelet-denoised evaluation targets, the absence of a naive persistence baseline, and best-of-N replicate reporting. We then re-evaluate all model families under a corrected protocol that controls for each. Performance is reported using root mean squared error, mean absolute percentage error, and the Pearson correlation coefficient, averaged across N = 30 independent replicates per configuration. We compare models on accuracy, stability across replicates, and architectural depth sensitivity, using the naive persistence forecast (predicting today's close as tomorrow's close) as a primary baseline against which all candidate models must demonstrate improvement.",
+  "published": "2026-11-20",
+  "updated": "2026-11-20",
+  "authors": "Hari Sitaula; Joseph Opitz",
+  "primary_category": "cs.LG",
+  "categories": "cs.LG",
+  "doi": "",
+  "url": "http://arxiv.org/abs/2611.27978v1",
+  "query": "weekly"
+ },
+ {
+  "arxiv_id": "2611.26999",
+  "title": "JevRisk: Zero-Shot Financial Risk Assessment with a Language Decision Model",
+  "abstract": "Banks must monitor every customer's financial risk, such as money laundering and credit default, by interpreting financial activity in the context of the customer's profile. Existing risk monitoring systems of banks are mostly based on expert-designed risk indicators, which apply predefined thresholds to every customer and cannot adapt to their personal situations. Supervised models recognise risk patterns from labelled customers, but each label often needs an expert's review or months of repayment history, which is slow and costly. Financial risk assessment therefore calls for a zero-shot decision system that minimises the need for labels and generalises across customers and risk types. To this end, we present JevRisk, a system for zero-shot financial risk assessment with a language decision model. JevRisk works in two steps. First, following regulatory guidelines in the finance domain, JevRisk computes exact risk indicators with code. Second, the language decision model (e.g., \\jev{}) reads these indicators together with the customer's profile and activity, judges the case in context with broad world knowledge, and returns the score of high risk. We evaluate JevRisk on the anti-money laundering task with public synthetic data from Scotiabank and on the credit risk task with real data from Home Credit and Lending Club. On both tasks, JevRisk outperforms rule-based and unsupervised methods, and is on par with or better than supervised methods (e.g., GBDT and TabPFN) trained on about a thousand labelled customers.",
+  "published": "2026-11-20",
+  "updated": "2026-11-20",
+  "authors": "Yaodong Yang; Li Huang; Junpeng Liang; Yi Ma; Hongyao Tang; Xingyu Fan; Jinpeng Li; Furui Liu",
+  "primary_category": "cs.LG",
+  "categories": "cs.LG; cs.AI",
+  "doi": "",
+  "url": "http://arxiv.org/abs/2611.26999v1",
+  "query": "weekly"
+ },
+ {
+  "arxiv_id": "2611.24496",
+  "title": "Harvesting Expert-Parallel Bubbles for Fine-Tuning",
+  "abstract": "GPUs are expensive, yet latency-critical large language model (LLM) inference leaves part of them idle. Colocation reclaims this capacity by running best-effort work, such as fine-tuning, alongside serving. Many leading LLMs now use a Mixture-of-Experts (MoE) architecture, which adds a new source of idle time. Under expert parallelism, MoE experts are spread across GPUs, and because the router sends uneven numbers of tokens to each GPU, lightly loaded GPUs wait for the most loaded one. Even after applying load balancing solutions, such bubbles still take 8--13% of prefill time. We present BubbleTea, the first colocation system that leverages expert-parallel bubbles for fine-tuning. Unlike existing colocation systems, which make one scheduling decision for all GPUs per forward pass, BubbleTea predicts each GPU's bubble at every layer from the router's token assignment, and fills it with short chunks of fine-tuning work that reuse the weights already loaded for serving. We also introduce compiler passes that automatically derive these chunks from the served LLM as-is, without porting each model architecture to a separate training engine. Our evaluation on three MoE models, served on four A100 GPUs, shows that fine-tuning throughput with BubbleTea is 1.9--6.2$\\times$ faster than with LLMStation, a state-of-the-art colocation system. BubbleTea keeps p90 inference latency within 10% of serving alone in 50 of 63 workloads, compared to 44 for LLMStation. On bursty production traces, BubbleTea trains 3.3$\\times$ faster than LLMStation and 14$\\times$ faster than a stock trainer colocated under CUDA MPS, with p90 inference latency staying within 7% of serving alone.",
+  "published": "2026-11-18",
+  "updated": "2026-11-18",
+  "authors": "Oana Balmau; Saurav Banka; Jiaxuan Chen; Anne-Marie Kermarrec; Ramya Narasimha Prabhu; Rafael Pires; Mathis Randl; Martijn de Vos",
+  "primary_category": "cs.OS",
+  "categories": "cs.OS; cs.AI; cs.DC",
+  "doi": "",
+  "url": "http://arxiv.org/abs/2611.24496v1",
+  "query": "weekly"
+ },
+ {
+  "arxiv_id": "2611.24039",
+  "title": "A Capability Framework for Evaluating Agentic AI Platforms in Regulated Enterprises",
+  "abstract": "Agentic AI platforms-systems in which LLM agents plan, invoke tools, retain memory and coordinate to change the state of enterprise systems-are being procured faster than they can be measured. Public agent benchmarks score models in fixed harnesses; enterprises buy integrated platforms whose orchestration, memory, governance and tooling layers dominate outcomes, and they buy them largely on the strength of vendor demonstrations. We report an industrial evaluation programme (\"bakeoff\") run by the innovation laboratory of a global bank in which ten platforms-spanning open-source frameworks, proprietary products and hyperscaler ecosystems-were assessed by a cross-functional panel on nine capability dimensions across three financial-services workloads: counterparty credit risk, retrieval-augmented generation and process automation. Scores separate the field into three tiers that are stable under alternative weightings, and surface workload-specific strengths that aggregates hide. A secondary analysis, however, finds Cronbach's alpha = 0.98 across nominally distinct dimensions and rank correlations >= 0.93 with the total for eight of nine: a halo effect indicating that demonstration-based scoring measures presentation as much as capability. From these lessons we propose a gate-then-score evaluation protocol with four layers (capability, execution reliability, governance gates, business value), trace-level reliability metrics estimated over repeated runs, an autonomy-readiness scale and a reproducibility protocol. We state precisely what the present evidence supports, and what a controlled harness must add to turn enterprise platform evaluation from structured judgement into measurement.",
+  "published": "2026-11-18",
+  "updated": "2026-11-18",
+  "authors": "Abbas Raza Ali; Muhammad Ajmal Siddiqui; Moona Zahid",
+  "primary_category": "cs.AI",
+  "categories": "cs.AI; cs.MA; stat.ML",
+  "doi": "",
+  "url": "http://arxiv.org/abs/2611.24039v1",
+  "query": "weekly"
+ },
+ {
+  "arxiv_id": "2611.23723",
+  "title": "When Price Charts Rhyme: Historical Visual Retrieval for Stock Return Prediction",
+  "abstract": "We study whether visually similar price histories predict similar future returns, using a vision model to retrieve each stock's most similar charts from three decades of U.S. price histories. A representation pretrained only on natural images already retrieves neighbors whose realized returns predict the cross-section of stock returns. Aligning the representation with subsequent returns more than doubles the strategy's Sharpe ratio and outperforms a convolutional neural network trained directly on chart images. The predictability is concentrated among stocks with greater limits to arbitrage. Returns and order imbalances around portfolio formation indicate that the signal identifies temporary selling pressure that partially reverts. A sparse autoencoder traces the return-aligned signal to recurring visual states that determine which historical charts are retrieved. Our approach traces each forecast to dated historical charts, making it more transparent than direct image-to-return models and linking rule-based technical analysis with machine-learning chart reading.",
+  "published": "2026-11-18",
+  "updated": "2026-11-18",
+  "authors": "Hui Chen; Haoyu Liu; Ke Wu; Dexin Zhou",
+  "primary_category": "q-fin.ST",
+  "categories": "q-fin.ST; q-fin.CP",
+  "doi": "",
+  "url": "http://arxiv.org/abs/2611.23723v1",
+  "query": "weekly"
+ }
+]
