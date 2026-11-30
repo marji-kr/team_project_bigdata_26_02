@@ -36,3 +36,6 @@ timestamp,stage,approach,seconds,n_papers,note
 2026-11-23T07:06:51,weekly_fetch,weekly,3.96,,
 2026-11-23T07:06:52,classify,keyword,0.9,574,
 2026-11-23T07:06:54,report,keyword,1.12,574,
+2026-11-30T07:42:45,weekly_fetch,weekly,3.68,,
+2026-11-30T07:42:46,classify,keyword,0.65,579,
+2026-11-30T07:42:47,report,keyword,0.89,579,
