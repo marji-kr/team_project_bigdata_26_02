@@ -1,0 +1,67 @@
+[
+ {
+  "arxiv_id": "2612.07868",
+  "title": "BATTLE: Belief-Augmented Two-Timescale Learning Algorithm for General-Sum Stochastic Games and its Application in Algorithmic Collusion",
+  "abstract": "We propose a belief-augmented two-timescale learning (BATTLE) algorithm for general-sum multi-agent reinforcement learning. Rather than solving a Nash equilibrium each episode as in the traditional Nash Q-learning, our approach combines a perturbed best-response rule, a fictitious-play belief estimator that requires observing only rivals' actions, and a two-timescale schedule that updates Q-values faster than policies and beliefs to tame non-stationarity. We prove that, from any initialization in the basin of a Lyapunov-stable rest point, the process converges with high probability to an $ε$-Nash equilibrium, without the global-optimum or saddle-point conditions the literature typically imposes. Applying BATTLE to the numerical examples of Bertrand oligopoly and algorithmic market making, we find that collusion is contingent, not universal. We isolate several decisive factors behind collusion formation. Initial policies and agents' patience determine which equilibrium the market reaches. Explicit belief modeling separates robust reward-punishment collusion from fragile pseudo-collusion. In market making, we identify adverse selection as a novel disciplining force-as informed trading intensifies, learned quotes retreat toward the competitive benchmark, so tacit collusion is likeliest in markets dominated by uninformed liquidity traders.",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "authors": "Nan Chen; Yumin Xu; Ruixun Zhang; Mingyue Zhong",
+  "primary_category": "q-fin.MF",
+  "categories": "q-fin.MF",
+  "doi": "",
+  "url": "http://arxiv.org/abs/2612.07868v1",
+  "query": "weekly"
+ },
+ {
+  "arxiv_id": "2612.07863",
+  "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+  "abstract": "Large language models (LLMs) have emerged as promising data annotators, yet their reliability and robustness for (i) subjective tasks such as emotion annotation, which often lack a gold standard because multiple reasonable interpretations exist for the underlying data, and (ii) high-stakes, domain-specific settings remain underexplored. Leveraging GPT-4o, this work develops and evaluates an explanation-driven framework for emotion annotation in financial earnings calls, using a two-stage prompt that first summarizes prepared remarks and then conditions on this summary to label each utterance while generating a natural-language explanation. Across ten system configurations, acoustic features are incorporated into prompts and the temperature parameter is varied to characterize the trade-off between model determinism and output diversity. Annotations are characterized by reliability, measured as internal consistency across repeated responses, together with explanation consistency and grounding, treating model-generated explanations as observable diagnostic signals. Findings indicate that low-temperature systems yield stable, grounded outputs and that, within fixed configurations, explanation consistency co-varies weakly but consistently with label agreement. In a crowdsourced preference study, graduate students with domain expertise showed a small, order-confounded preference for the low-temperature system and no reliable preference between prompts with and without acoustic features. Directional patterns are examined in two additional models, Llama 3.3 and Claude Sonnet 4.6, at a low temperature and the highest supported under the deployments used. These results characterize how prompt design and temperature shape the reliability and explanation consistency of LLM annotations in a subjective, domain-specific task, offering an evaluation protocol for settings without a gold standard.",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "authors": "Jamshed Kaikaus; Robert J. Brunner",
+  "primary_category": "cs.CL",
+  "categories": "cs.CL; q-fin.GN",
+  "doi": "",
+  "url": "http://arxiv.org/abs/2612.07863v1",
+  "query": "weekly"
+ },
+ {
+  "arxiv_id": "2612.06476",
+  "title": "Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection",
+  "abstract": "Every card payment processed by a payment service provider must be screened for fraud before it is authorized. Many fraud patterns, such as card-testing bursts and identities reused across unrelated cardholders, only emerge from the stream of payments received by a merchant, and are difficult to capture with per-payment engineered features. In this paper, we present Chopper, a transformer-based model that is pre-trained on merchant-level payment sequences and fine-tuned for credit card fraud detection. Chopper alternates attention within and across payments through a small set of summary tokens per payment, and it introduces two components tailored to payment data: 1) a within-sequence rank tokenization that exposes the repetition of high-cardinality identity attributes, such as card numbers, exactly and with a vocabulary independent of their cardinality; and 2) a leakage-free sequence construction that pairs the merchant's recent payments with a fraud-enriched historical context. On an out-of-time month of approximately 5M payments, Chopper improves over a gradient-boosted tree baseline, whose engineered features include more than 300 context features computed over the same sequences, by 105% in PR-AUC, and by 27% in recall and 12% in partial ROC-AUC at 1% false positive rate.",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "authors": "Claudio Salvatore Arcidiacono; Ryan C. G. Chaves; Roman Y. Enzmann; Georgios Kolovos",
+  "primary_category": "cs.LG",
+  "categories": "cs.LG; cs.CE; cs.CL; cs.IR; q-fin.CP",
+  "doi": "",
+  "url": "http://arxiv.org/abs/2612.06476v1",
+  "query": "weekly"
+ },
+ {
+  "arxiv_id": "2612.05866",
+  "title": "The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets",
+  "abstract": "Institutional traders increasingly deploy foundation large language models (LLMs) to parse real-time news and execute low-latency algorithmic strategies, yet shared model architectures risk synchronizing order flows across the market. Exploiting the public launch of GPT4 as an exogenous shock in a 24/7 digital asset market free of trading halts, we employ a triple-difference (DDD) design across 20 major digital assets, comparing news-intensive to news-sparse digital assets during acute information arrivals. We uncover a fundamental efficiency-fragility trade-off: while foundation LLMs compress effective bid-ask spreads and accelerate intraday price discovery during news shocks, they simultaneously trigger a 48.30% surge in intraday flash crash tail risk. Using explainable machine learning, including Extreme Gradient Boosting (XGBoost) and Shapley Additive Explanations (SHAP), along with non-parametric bootstrap mediation, we show that non-linear cross-asset algorithmic crowding mediates 47.22% of the tail-risk amplification, whereas granular order splitting acts as a benign liquidity-provision mechanism. At the systemic level, unsupervised regime-switching and network structure analyses reveal that AI-driven synchronization increases latent contagion-regime occupancy, intensifies cross-group return co-movement, and expands multi-asset co-crash breadth by 54.57%. These findings remain robust to macroeconomic confounders, placebo falsifications, and alternative microstructure specifications. Finally, a friction-adjusted out-of-sample backtest demonstrates that conditioning market-making exposure on real-time crowding signals substantially mitigates flash-crash drawdowns. Overall, model homogeneity in AI trading acts as a novel channel of endogenous systemic fragility, underscoring the need for crowding-aware risk controls.",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "authors": "Yiyao Yang",
+  "primary_category": "stat.AP",
+  "categories": "stat.AP; q-fin.TR",
+  "doi": "",
+  "url": "http://arxiv.org/abs/2612.05866v1",
+  "query": "weekly"
+ },
+ {
+  "arxiv_id": "2612.05183",
+  "title": "Lip Readers Are Good Teachers but Blind Critics: Lip-Reading-Supervised Latent Diffusion for a Photoreal Digital Human",
+  "abstract": "We make the mouth of a photoreal game-engine character (a MetaHuman) readable by fine-tuning a latent-diffusion lip-sync model, LatentSync 1.6, with the loss of an automatic lip reader. The lip reader scores a one-step estimate of the clean frames. Alongside it are a regulariser towards the stock model, a temporal term and a mouth reconstruction term. Two readers score the muted video: the optimisation reader (auto_avsr) and a judge from another model family (AV-HuBERT). Comparisons are paired per clip in reader likelihood, on test sets that are each read once and then retired. On 60 Harvard sentences, written by others and unseen during development, the plain render has 75%/78% word error (auto_avsr/AV-HuBERT), stock LatentSync 54%/67%, and the final system 22%/32%. A control trained identically but without the lip-reading term reads 68%/77%, against 21%/31% with it. The gain comes from the lip reader, not from adapting to the character. The readers are good teachers but blind critics. A person watching the outputs reported flicker, a twitch, a lack of expression and a smudged mouth interior. At the size first noticed, calibrated versions of these defects move the readers by at most 0.03 nats, against a fine-tuning gain of over 1 nat, and blurring the plain render's mouth makes it more readable. We trace the twitch to LatentSync's per-frame face alignment and fix it with temporal smoothing. Seams, stutter and the mouth interior are fixed with temporal co-denoising, native-rate rendering and a reconstruction term on renders lit to show the teeth, with no net loss of readability. The study covers one character, one voice and one non-blind viewer, with no human study. We document the full protocol and recipe, which used 73 US dollars of rented GPU time.",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "authors": "Kaloyan Chernev",
+  "primary_category": "cs.CV",
+  "categories": "cs.CV; cs.GR; cs.LG",
+  "doi": "",
+  "url": "http://arxiv.org/abs/2612.05183v1",
+  "query": "weekly"
+ }
+]
